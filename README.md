@@ -58,17 +58,11 @@ target for future improvement (more data / longer training).
 
 \`\`\`bash
 git clone <https://github.com/TasneemAlnaasan/road-damage-detection.git>
-
 cd 
-
 road-damage-detection
-
 pip install -r 
-
 requirements.txt
-
 cd app
-
 streamlit run app.py
 \`\`\`
 
@@ -76,4 +70,4 @@ streamlit run app.py
 
 - Expand training data (more images per class, especially lateral cracking)
 - Manual annotation of locally-collected images
-- Deploy as a public API alongside the Streamlit interface
+
