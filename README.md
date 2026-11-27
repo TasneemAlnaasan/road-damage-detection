@@ -1,6 +1,6 @@
 # 🛣️ Road Damage Detection
 
-🔗 **[Live Demo](https://pzhxtgoklzzt6ftujeusmv.streamlit.app/)**
+🔗 **[Live Demo] (https://road-damage-detector00.streamlit.app/)**
 
 A computer vision project that detects and classifies road surface damage
 (potholes and cracks) from images, using a fine-tuned YOLOv8 model.
@@ -44,7 +44,7 @@ target for future improvement (more data / longer training).
 
 ## Demo
 
-🔗 Try the live app here: (https://pzhxtgoklzzt6ftujeusmv.streamlit.app/)
+🔗 Try the live app here (https://road-damage-detector00.streamlit.app/)
 
 ## Tech Stack
 
@@ -58,9 +58,17 @@ target for future improvement (more data / longer training).
 
 \`\`\`bash
 git clone <https://github.com/TasneemAlnaasan/road-damage-detection.git>
-cd road-damage-detection
-pip install -r requirements.txt
+
+cd 
+
+road-damage-detection
+
+pip install -r 
+
+requirements.txt
+
 cd app
+
 streamlit run app.py
 \`\`\`
 
